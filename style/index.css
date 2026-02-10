@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
+nav {
+  background-color: wheat;
+}
+nav h3:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+nav h1:hover {
+  animation-name: rotarTitulo;
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+}
+
+@keyframes rotarTitulo {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(-10deg);
+  }
+}
+.nav-link, #contMedio h1 {
+  color: #003942;
+}
+
+h1, h3, a, h4 {
+  color: whitesmoke;
+  font-family: "Pacifico";
+}
+
+#contMedio {
+  height: 100px;
+}
+#divFondoInicio {
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#divFondoInicio #fondoInicio {
+  width: 100%;
+  height: 100%;
+  filter: brightness(0.4);
+}
+#divFondoInicio #fondoInicio:hover {
+  animation-name: subirBrillo;
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+}
+#divFondoInicio h1 {
+  width: 30%;
+  position: absolute;
+  left: 32.5%;
+  text-align: center;
+}
+
+@keyframes subirBrillo {
+  0% {
+    filter: brightness(0.4);
+  }
+  100% {
+    filter: brightness(0.6);
+  }
+}
+#contCards {
+  background-color: rgba(245, 222, 179, 0.678);
+  display: flex;
+  width: 100%;
+}
+#contCards div {
+  cursor: pointer;
+  border-radius: 10px;
+  margin-left: 3%;
+  margin-right: 3%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+#contCards div:hover h1 {
+  transform: scale(1.1);
+}
+#contCards div:not(.divTitulo) {
+  box-shadow: 3px 3px 3px grey;
+}
+#contCards div:hover:not(.divTitulo) {
+  animation-name: cardsSombra;
+  animation-duration: 0.5s;
+  animation-fill-mode: forwards;
+}
+#contCards div img {
+  width: 80%;
+  margin-left: 10%;
+  margin-top: 10px;
+  height: 40%;
+}
+#contCards div p {
+  margin-top: 10px;
+  width: 80%;
+  margin-left: 10%;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #003942;
+}
+#contCards div h4 {
+  color: #003942;
+}
+#contCards div h4:hover {
+  animation-name: rotarTitulo;
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+}
+#contCards div div {
+  width: 100%;
+  margin-left: 0;
+}
+#contCards div div h1 {
+  color: #003942;
+  margin-top: 10px;
+}
+
+#contMensaje {
+  width: 100%;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(245, 222, 179, 0.678);
+}
+#contMensaje h1, #contMensaje h4 {
+  color: #003942;
+}
+#contMensaje h1 {
+  margin-bottom: 25px;
+}
+#contMensaje h4:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.container a {
+  color: #003942;
+}
+.container a:hover {
+  cursor: pointer;
+  text-decoration: underline !important;
+}
+
+@keyframes cardsSombra {
+  0% {
+    box-shadow: 3px 3px 3px grey;
+  }
+  100% {
+    box-shadow: 0px 0px 0px transparent;
+  }
+}/*# sourceMappingURL=index.css.map */

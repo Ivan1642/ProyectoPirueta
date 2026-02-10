@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
+nav {
+  background-color: wheat;
+}
+nav h3:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+nav h1:hover {
+  cursor: pointer;
+  animation-name: rotarTitulo;
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+}
+
+@keyframes rotarTitulo {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(-10deg);
+  }
+}
+.nav-link, .container a {
+  color: #003942;
+}
+
+h1, h3, a, h4 {
+  color: whitesmoke;
+  font-family: "Pacifico";
+}
+
+.container a:hover {
+  cursor: pointer;
+  text-decoration: underline !important;
+}
+
+#divMenu {
+  width: 100%;
+  height: 100px;
+  background-color: rgba(245, 222, 179, 0.678);
+}
+#divMenu .separador {
+  width: 1px;
+  height: 50%;
+  background-color: #003942;
+  margin-left: 4%;
+  margin-right: 4%;
+}
+#divMenu h2 {
+  color: whitesmoke;
+}
+#divMenu h2:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+#form1, #form2 {
+  height: 400px;
+  width: 100%;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+label {
+  color: #003942;
+  font-family: "Pacifico";
+}
+
+#divColor {
+  height: 800px;
+  width: 100%;
+  background-color: whitesmoke;
+}
+
+button, input, select {
+  color: #003942;
+  border: 2px solid wheat;
+  font-family: "Pacifico";
+}
+button::-moz-placeholder, input::-moz-placeholder, select::-moz-placeholder {
+  color: #003942;
+}
+button::placeholder, input::placeholder, select::placeholder {
+  color: #003942;
+}
+
+#reservaRealizada {
+  position: absolute;
+  left: 0;
+  top: 400px;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background-color: wheat;
+  height: 300px;
+  width: 100vw;
+}
+#reservaRealizada span {
+  color: whitesmoke;
+  height: 30px;
+  width: 30px;
+}
+
+#btnReservar:focus + #reservaRealizada {
+  display: flex;
+}/*# sourceMappingURL=reservas.css.map */

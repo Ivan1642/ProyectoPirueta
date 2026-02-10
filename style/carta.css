@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Grechen+Fuemen&family=Pacifico&display=swap");
+nav {
+  background-color: wheat;
+}
+nav h3:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+nav h1:hover {
+  cursor: pointer;
+  animation-name: rotarTitulo;
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+}
+
+@keyframes rotarTitulo {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(-10deg);
+  }
+}
+.nav-link, .container a {
+  color: #003942;
+}
+
+h1, h3, a, h4 {
+  color: whitesmoke;
+  font-family: "Pacifico";
+}
+
+.container a:hover {
+  cursor: pointer;
+  text-decoration: underline !important;
+}
+
+#divMenu {
+  width: 100%;
+  height: 100px;
+  background-color: rgba(245, 222, 179, 0.678);
+}
+#divMenu .separador {
+  width: 1px;
+  height: 50%;
+  background-color: #003942;
+  margin-left: 4%;
+  margin-right: 4%;
+}
+#divMenu h2 {
+  color: whitesmoke;
+}
+#divMenu h2:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+#divMenu #platos {
+  color: #003942;
+}
+
+.comidas {
+  height: 300px;
+  width: 100%;
+  background-color: #003942;
+}
+.comidas .card {
+  border-radius: 10px;
+  height: 250px;
+  width: 25%;
+  border: 2px solid wheat;
+}/*# sourceMappingURL=carta.css.map */

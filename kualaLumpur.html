@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <title>Pirueta kuala Lumpur</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous"/>
+        <link rel="stylesheet" href="./style/kualaLumpur.css">
+    </head>
+    <body>
+        <header>
+            <nav class="navbar navbar-dark d-flex justify-content-center fixed-top">
+                <div class="container-fluid d-flex justify-content-between">
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDarkDropdown" aria-controls="navbarNavDarkDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+    
+                  <h1 onclick="window.location.href='index.html'">Pirueta</h1>
+                  <h3 onclick="window.location.href='reservas.html'">Reservar</h3>
+                  
+                  <div class="collapse navbar-collapse" id="navbarNavDarkDropdown">
+                    <ul class="navbar-nav">
+                      <li class="nav-item">
+                        <a class="nav-link" href="kualaLumpur.html">Kuala Lumpur</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="mexico.html">Viena</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="mexico.html">Mexico</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+        </header>
+        <main>
+          <!-- Fondo -->
+          <div id="divFondo">
+            <img src="./images/kualaLumpur2.jpg">
+            <h3>Pirueta</h3>
+            <h1>KUALA LUMPUR</h1>
+            <div>
+              <h4 onclick="window.location.href='reservas.html'">Reservar</h4>
+              <h4 onclick="window.location.href='carta.html'">Carta</h4>
+            </div>
+          </div>
+
+          <!-- Div separación -->
+          <div id="divSeparacion" class="d-flex justify-content-center align-items-center text-center">
+            <h1>DESCUBRE <br> KUALA LUMPUR</h1>
+          </div>
+
+          <!-- Imagen expandible -->
+          <div class="contImgExp">
+              <img src="./images/kualaLumpur3.jpeg" id="imgExp1">
+          </div>
+
+          <!-- Separador -->
+          <div id="separador"></div>
+
+          <!-- Imagen expandible 2 -->
+          <div class="contImgExp">
+            <img src="./images/kualaLumpur4.jpg" id="imgExp2">
+          </div>
+
+          <!-- Div Imagenes comidas -->
+          <div id="contImgCarta">
+            <div><img src="./images/comida/kualaLumpur/comida1.jpg"></div>
+            <div id="imgGrande"><img src="./images/comida/kualaLumpur/comida2.jpg"></div>
+            <div><img src="./images/comida/kualaLumpur/comida3.jpg"></div>
+          </div> 
+
+          <!-- Carta -->
+          <div class="contCarta">
+            <h3 id="noEnlace">Conoce nuestra</h3>
+           </div>
+           <div class="contCarta">
+            <h3 onclick="window.location.href='carta.html'">Carta</h3>
+           </div>
+        </main>
+        <footer class="text-center py-4">
+            <div class="container">
+                <p class="mb-1">&copy; 2025 Pirueta. Todos los derechos reservados.</p>
+                <p class="mb-0">
+                  <a href="" class="text-decoration-none mx-2">Aviso legal</a>
+                  <a href="" class="text-decoration-none mx-2">Política de privacidad</a>
+                  <a href="" class="text-decoration-none mx-2">Contacto</a>
+                  <a href="" class="text-decoration-none mx-2">Tik Tok</a>
+                  <a href="" class="text-decoration-none mx-2">Instagram</a>
+                </p>
+              </div>
+        </footer>
+        <!-- Bootstrap JavaScript Libraries -->
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+" crossorigin="anonymous"></script>
+        <script src="./js/expandirImagen.js"></script>
+    </body>
+</html>

@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+$beige: wheat;
+$beigeWithOp: rgba(245, 222, 179, 0.678);
+$letras: whitesmoke;
+$azul: #003942;
+
+nav{
+    background-color: $beige;
+    h3:hover{
+        text-decoration: underline;
+        cursor: pointer;
+    }
+    h1:hover{
+        cursor: pointer;
+        animation-name: rotarTitulo;
+        animation-duration: 1s;
+        animation-fill-mode: forwards;
+    }
+}
+
+@keyframes rotarTitulo {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(-10deg);
+    }
+}
+
+.nav-link{
+    color: $azul;
+}
+
+h1,h3,a,h4{
+    color: $letras;
+    font-family: 'Pacifico';
+}
+
+.container{
+    a{
+        @extend .nav-link;
+    }
+    a:hover{
+        cursor: pointer;
+        text-decoration: underline !important;
+    }
+}
+
+#divMenu{
+    width: 100%;
+    height: 100px;
+    background-color: $beigeWithOp;
+    .separador{
+        width: 1px;
+        height: 50%;
+        background-color: $azul;
+        margin-left: 4%;
+        margin-right: 4%;
+    }
+    h2{
+        color: $letras;
+        &:hover{
+            text-decoration: underline;
+            cursor: pointer;
+        }
+    }
+}
+
+#form1{
+    height: 400px;
+    width: 100%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-align: center
+}
+
+#form2{
+    @extend #form1;
+}
+
+label{
+    color: $azul;
+    font-family: 'Pacifico';
+}
+
+#divColor{
+    height: 800px;
+    width: 100%;
+    background-color: $letras;
+}
+
+button,input,select{
+    color: $azul;
+    border: 2px solid $beige;
+    font-family: 'Pacifico';
+    &::placeholder{
+        color: $azul;
+    }
+}
+
+#reservaRealizada{
+    position: absolute;
+    left: 0;
+    top: 400px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background-color: $beige;
+    height: 300px;
+    width: 100vw;
+    span{
+        color: $letras;
+        height: 30px;
+        width: 30px;
+    }
+}
+
+#btnReservar{
+    &:focus + #reservaRealizada{
+    display: flex;
+    }
+}

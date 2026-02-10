@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+$beige: wheat;
+$beigeWithOp: rgba(245, 222, 179, 0.678);
+$letras: whitesmoke;
+$azul: #003942;
+
+@mixin tamanyoCards{
+    width: 80%;
+    margin-left: 10%;
+}
+
+@mixin top10px{
+    margin-top: 10px;
+}
+
+nav{
+    background-color: $beige;
+    h3:hover{
+        text-decoration: underline;
+        cursor: pointer;
+    }
+    h1:hover{
+        animation-name: rotarTitulo;
+        animation-duration: 1s;
+        animation-fill-mode: forwards;
+    }
+}
+
+@keyframes rotarTitulo {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(-10deg);
+    }
+}
+
+.nav-link{
+    color: $azul;
+}
+
+h1,h3,a,h4{
+    color: $letras;
+    font-family: 'Pacifico';
+}
+
+#contMedio{
+    height: 100px;
+    h1{
+        @extend .nav-link;
+    }
+}
+
+#divFondoInicio{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    #fondoInicio{
+        width: 100%;
+        height: 100%;
+        filter: brightness(0.4);
+        &:hover{
+            animation-name: subirBrillo;
+            animation-duration: 1s;
+            animation-fill-mode: forwards;
+        }
+    }
+    h1{
+        width: 30%;
+        position: absolute;
+        left: 32.5%;
+        text-align: center;
+    }
+}
+
+@keyframes subirBrillo {
+    0%{
+        filter: brightness(0.4);
+    }
+    100%{
+        filter: brightness(0.6);
+    }
+}
+
+#contCards{
+    background-color: $beigeWithOp;
+    display: flex;
+    width: 100%;
+    div{
+        cursor: pointer;
+        border-radius: 10px;
+        margin-left: 3%;
+        margin-right: 3%;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        &:hover h1{
+            transform: scale(1.1);
+        }
+        &:not(.divTitulo){
+            box-shadow: 3px 3px 3px grey;
+        }
+        &:hover:not(.divTitulo){
+            animation-name: cardsSombra;
+            animation-duration: 0.5s;
+            animation-fill-mode: forwards;
+        }
+        img{
+            @include tamanyoCards();
+            @include top10px();
+            height: 40%
+        }
+        p{
+            @include top10px();
+            @include tamanyoCards();
+            text-align: center;
+            margin-bottom: 10px;
+            color: #003942;
+        }
+        h4{
+            color: #003942;
+            &:hover{
+                animation-name: rotarTitulo;
+                animation-duration: 1s;
+                animation-fill-mode: forwards;
+            }
+        }
+        div{
+            width: 100%;
+            margin-left: 0;
+            h1{
+                color: #003942;
+                @include top10px();
+            }
+        }
+    }
+}
+
+#contMensaje{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: $beigeWithOp;
+    h1,h4{
+        color: $azul;
+    }
+    h1{
+        margin-bottom: 25px;
+    }
+    h4:hover{
+        text-decoration:underline;
+        cursor: pointer;
+    }
+}
+
+.container{
+    a{
+        color: $azul;
+    }
+    a:hover{
+        cursor: pointer;
+        text-decoration: underline !important;
+    }
+}
+
+@keyframes cardsSombra {
+    0%{
+        box-shadow: 3px 3px 3px grey;
+    }
+
+    100%{
+        box-shadow: 0px 0px 0px transparent;
+    }
+}

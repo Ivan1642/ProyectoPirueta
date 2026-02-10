@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Grechen+Fuemen&family=Pacifico&display=swap');
+//Grechen Fuemen
+
+$beige: wheat;
+$beigeWithOp: rgba(245, 222, 179, 0.678);
+$letras: whitesmoke;
+$azul: #003942;
+
+nav{
+    background-color: $beige;
+    h3:hover{
+        text-decoration: underline;
+        cursor: pointer;
+    }
+    h1:hover{
+        cursor: pointer;
+        animation-name: rotarTitulo;
+        animation-duration: 1s;
+        animation-fill-mode: forwards;
+    }
+}
+
+@keyframes rotarTitulo {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(-10deg);
+    }
+}
+
+.nav-link{
+    color: $azul;
+}
+
+h1,h3,a,h4{
+    color: $letras;
+    font-family: 'Pacifico';
+}
+
+.container{
+    a{
+        @extend .nav-link;
+    }
+    a:hover{
+        cursor: pointer;
+        text-decoration: underline !important;
+    }
+}
+
+#divMenu{
+    width: 100%;
+    height: 100px;
+    background-color: $beigeWithOp;
+    .separador{
+        width: 1px;
+        height: 50%;
+        background-color: $azul;
+        margin-left: 4%;
+        margin-right: 4%;
+    }
+    h2{
+        color: $letras;
+        &:hover{
+            text-decoration: underline;
+            cursor: pointer;
+        }
+    }
+    #platos{
+        color: $azul;
+    }
+}
+
+.comidas{
+    height: 300px;
+    width: 100%;
+    background-color: $azul;
+    .card{
+        border-radius: 10px;
+        height: 250px;
+        width: 25%;
+        border: 2px solid $beige;
+    }
+}

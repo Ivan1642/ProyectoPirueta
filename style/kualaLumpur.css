@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
+body {
+  background-color: whitesmoke;
+}
+
+nav {
+  background-color: wheat;
+}
+nav h3:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+nav h1:hover {
+  cursor: pointer;
+  animation-name: rotarTitulo;
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+}
+
+@keyframes rotarTitulo {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(-10deg);
+  }
+}
+.nav-link, .container a {
+  color: #003942;
+}
+
+h1, h3, a, h4 {
+  color: whitesmoke;
+  font-family: "Pacifico";
+}
+
+.container a:hover {
+  cursor: pointer;
+  text-decoration: underline !important;
+}
+
+#divFondo {
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#divFondo img {
+  width: 100%;
+  height: 100%;
+}
+#divFondo h1 {
+  position: absolute;
+  text-align: center;
+}
+#divFondo h3 {
+  position: absolute;
+  text-align: center;
+  top: 160px;
+}
+#divFondo h4:nth-child(2) {
+  margin-left: 5%;
+}
+#divFondo h4:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+#divFondo div {
+  position: absolute;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: 340px;
+  height: 100px;
+  width: 100%;
+}
+
+#divSeparacion {
+  background-color: rgba(245, 222, 179, 0.678);
+  height: 300px;
+  width: 100%;
+}
+#divSeparacion h1 {
+  color: #003942;
+}
+
+.contImgExp {
+  background-color: whitesmoke;
+  width: 100%;
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contImgExp img {
+  height: 500px;
+  width: 10%;
+  transition: width 1s ease-out;
+}
+
+.scroll-expand {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+#separador {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  height: 2px;
+  width: 30%;
+  background-color: #003942;
+  margin-left: 35%;
+}
+
+#contImgCarta {
+  width: 100%;
+  height: 600px;
+  background-color: rgba(245, 222, 179, 0.678);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#contImgCarta div {
+  border: 1px solid grey;
+  border-radius: 10px;
+  height: 400px;
+  width: 15%;
+}
+#contImgCarta img {
+  width: 100%;
+  height: 100%;
+}
+#contImgCarta #imgGrande {
+  height: 450px;
+  width: 17.5%;
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+.contCarta {
+  width: 100%;
+  height: 50px;
+  background-color: rgba(245, 222, 179, 0.678);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contCarta h3 {
+  color: #003942;
+}
+.contCarta h3:hover:not(#noEnlace) {
+  text-decoration: underline;
+  cursor: pointer;
+}/*# sourceMappingURL=kualaLumpur.css.map */
